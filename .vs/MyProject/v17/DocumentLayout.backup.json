@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kent\\Desktop\\MyProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|c:\\users\\kent\\desktop\\myproject\\myproject\\reportviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\reportviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\crystalreport1.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\crystalreport1.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\eventtransactionlogmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\eventtransactionlogmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\reportviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\reportviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\eventtransactionlogmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\eventtransactionlogmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\admindataupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\admindataupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\adminbookingmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\adminbookingmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\adminevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\adminevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\admintransactionforreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\admintransactionforreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\adminevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\adminevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\admintransactionforreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\admintransactionforreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\transactionlogmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\transactionlogmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\dbhelper\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\dbhelper\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|C:\\Users\\Kent\\Desktop\\MyProject\\myproject\\connection\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFC8C6E-ED93-4DDF-BE06-4AA94D8CA6BD}|MyProject\\MyProject.csproj|solutionrelative:myproject\\connection\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportViewer.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\ReportViewer.cs",
+              "RelativeDocumentMoniker": "MyProject\\ReportViewer.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\ReportViewer.cs",
+              "RelativeToolTip": "MyProject\\ReportViewer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T17:23:01.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventTransactionLogManager.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\EventTransactionLogManager.cs",
+              "RelativeDocumentMoniker": "MyProject\\EventTransactionLogManager.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\EventTransactionLogManager.cs",
+              "RelativeToolTip": "MyProject\\EventTransactionLogManager.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAAwGEAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T17:09:13.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrystalReport1.rpt",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\CrystalReport1.rpt",
+              "RelativeDocumentMoniker": "MyProject\\CrystalReport1.rpt",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\CrystalReport1.rpt",
+              "RelativeToolTip": "MyProject\\CrystalReport1.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAOsSURBVDhPrZPbS1xXFIe/vc85c9EzahyNlzSaGCNqjfahxtCkLT6UtBB6hZA\u002BlDw0aMhLodA\u002BFNLS5A9o6Y0g9CFQEnolNUgofYi0pSmkSY3RxkacUI0Tm8w4jnNm5szMmbP7MMbOjD52wYLN2vv3sdbmt\u002BD/Ctc9hFJKFNc\u002BHb3eL1xxsri2aQhx9cQLj50uqbluA7C3BPjZdxOHDI\u002B82NUaxKNLAIQoecJixCIcSdxGiRGP8I4ce7ErUXxfUBWFoWv07aqnd1c9PTvreHRHsCS31lTg9xodLY2Bd4ThvPTh95MNxfoNQAAhIJHKEomnN2QqkyNY5Wegq6lWk\u002BKsodyDn1yeMh9qNwWyNqqUG1MA96IWY1dCpLMOoD5gJTv8UFcK1ECKgkiKwlkKQVZk\u002BFFd4j5LbN8aYG9XI33t9Qx0NdFUa9ZW\u002BozApkB9DcRah5oUpKTFNJNctL7li8TnzGk3aQ6aNAdNttWZVPoNPLq\u002BzijtUNeQUgCFzmJujNn8LLfENFPJG3yzeo4Lya\u002BZyU2jaQJNE5SZANl69I6v\u002B8SU2TY0Vx2zZKVSElcpMqSZyFznp/Q4eS2HFy\u002BO6zCWuMCZ5Y9YcZZBKAofVATEkxpMZ\u002BWQ69onf5hQr90OK6KrDqPLl7iWvEY6Y7NwP4wVTeDEHHLRHL8t/MobN4\u002BTyK9s6FA/c7zZn8lka\u002BJJt2Fm0a6bupvh9FcRjC3txBpCxBp/h4BC5CX2HzaZcIb27bt58/Bb1HiqEWK5BCgPdOh/9bd5f\u002B55hMu9Lfp0/24/y4kcodla5m/sIRrqJKUlkY7ECTsMVOxjaM8wT9Ttx6f7ygYGaZrmn\u002B\u002B/\u002B\u002BX44lJ8tK1eXXm6y\u002BCZPj8\u002BQ5Bc6MS99Rzi7160tJfHt/Xz\u002BuAxjjz1KlIWHFG\u002BmlIIoUZGhnPPD3ZGFmP2UsxK8fI\u002Bk/3dfhq3GKilHdhjRwmm2njvlVMcPnCkYHIh1q2lr\u002B095bbxahoeQ6eywktHk4\u002BWeoMKn06Nt5a3207R7utGKbW\u002BNZom0DVBEW\u002BT1ROCvCuIWJDNS6oDOrWmjimrwJUopcoFyCJMCTCV1VhJCX6ZsZmPuui6RmudoKfZIbpiMf9Pgjv34oTC/2Um55SMXPKj58cXn1SIj\u002BO2pyVpq4CTzwu/losHvfG78dXESk1VhW2afsfjNdxinVD5888OtJ\u002BjHGhZVlMe7WDecYcSKbvHStrywbI1MTkTPjsXenDVyaQXcjvt1ZHh4Vyxrjj\u002BBTzQeWp0atADAAAAAElFTkSuQmCC",
+              "WhenOpened": "2024-05-25T16:50:06.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportViewer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\ReportViewer.cs",
+              "RelativeDocumentMoniker": "MyProject\\ReportViewer.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\ReportViewer.cs [Design]",
+              "RelativeToolTip": "MyProject\\ReportViewer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T16:47:22.175Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "MyProject\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:42:55.662Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminDashboard.cs",
+              "RelativeToolTip": "MyProject\\AdminDashboard.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAADwv2gAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:21:57.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventTransactionLogManager.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\EventTransactionLogManager.cs",
+              "RelativeDocumentMoniker": "MyProject\\EventTransactionLogManager.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\kent Files\\MyProject\\MyProject\\EventTransactionLogManager.cs [Design]",
+              "RelativeToolTip": "..\\kent Files\\MyProject\\MyProject\\EventTransactionLogManager.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:41:46.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDataUpdate.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminDataUpdate.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminDataUpdate.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\kent Files\\MyProject\\MyProject\\AdminDataUpdate.cs [Design]",
+              "RelativeToolTip": "..\\kent Files\\MyProject\\MyProject\\AdminDataUpdate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:42:56.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminBookingManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminBookingManagement.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminBookingManagement.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\kent Files\\MyProject\\MyProject\\AdminBookingManagement.cs [Design]",
+              "RelativeToolTip": "..\\kent Files\\MyProject\\MyProject\\AdminBookingManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:42:53.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminEvent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminEvent.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminEvent.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\kent Files\\MyProject\\MyProject\\AdminEvent.cs [Design]",
+              "RelativeToolTip": "..\\kent Files\\MyProject\\MyProject\\AdminEvent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:42:50.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminLogin.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminLogin.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\kent Files\\MyProject\\MyProject\\AdminLogin.cs [Design]",
+              "RelativeToolTip": "..\\kent Files\\MyProject\\MyProject\\AdminLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:42:35.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminTransactionforReservation.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminTransactionforReservation.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminTransactionforReservation.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminTransactionforReservation.cs",
+              "RelativeToolTip": "MyProject\\AdminTransactionforReservation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T09:38:07.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminEvent.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminEvent.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminEvent.cs",
+              "RelativeToolTip": "MyProject\\AdminEvent.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAvwCcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T08:58:35.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminTransactionforReservation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\AdminTransactionforReservation.cs",
+              "RelativeDocumentMoniker": "MyProject\\AdminTransactionforReservation.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\kent Files\\MyProject\\MyProject\\AdminTransactionforReservation.cs [Design]",
+              "RelativeToolTip": "..\\kent Files\\MyProject\\MyProject\\AdminTransactionforReservation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T08:53:15.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\DBHelper\\DBHelper.cs",
+              "RelativeDocumentMoniker": "MyProject\\DBHelper\\DBHelper.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\DBHelper\\DBHelper.cs",
+              "RelativeToolTip": "MyProject\\DBHelper\\DBHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T10:50:21.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TransactionLogManager.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\TransactionLogManager.cs",
+              "RelativeDocumentMoniker": "MyProject\\TransactionLogManager.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\TransactionLogManager.cs",
+              "RelativeToolTip": "MyProject\\TransactionLogManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T08:55:09.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\Connection\\Connection.cs",
+              "RelativeDocumentMoniker": "MyProject\\Connection\\Connection.cs",
+              "ToolTip": "C:\\Users\\Kent\\Desktop\\MyProject\\MyProject\\Connection\\Connection.cs",
+              "RelativeToolTip": "MyProject\\Connection\\Connection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T10:49:56.04Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
